@@ -1,0 +1,8 @@
+numpy
+pybullet
+opencv-python
+gymnasium
+stable-baselines3
+torch
+tqdm
+rich
